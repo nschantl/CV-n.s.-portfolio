@@ -1,7 +1,7 @@
 {
   "cvLanguage": "en",
   "meta": {
-    "pageTitle": "Lorem Musterfrau — CV"
+    "pageTitle": "N.S. — CV"
   },
   "ariaNavbarLabel": "Main",
   "sectionTitles": {
@@ -15,9 +15,9 @@
     "whyHireMe": "Why hire me?"
   },
   "person": {
-    "firstName": "Lorem",
-    "lastName": "Musterfrau",
-    "jobTitle": "Junior Web Developer",
+    "firstName": "Norina",
+    "lastName": "Schantl",
+    "jobTitle": "Netzwerktechnikerin",
     "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit — I build simple, clear websites.",
     "email": "lorem.musterfrau@email.com",
     "phone": "+43 664 1234567",
